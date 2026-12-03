@@ -45,7 +45,7 @@ from rosario_data import (  # noqa: E402
 )
 
 APP_ID = "io.github.beneretta80.rosarium"
-VERSIONE = "1.1.0"
+VERSIONE = "1.1.1"
 IMG_DIR = os.path.join(BASE_DIR, "images")
 
 
@@ -69,7 +69,8 @@ MISTERI_DEL_GIORNO = {0: 0, 1: 2, 2: 3, 3: 1, 4: 2, 5: 0, 6: 3}
 
 CSS = """
 window.rosarium { background: #faf0e6; }
-window.rosarium label { color: #5D2F00; }
+window.rosarium .prayer, window.rosarium .intro-text, window.rosarium .intro-subtitle,
+window.rosarium .dim-text, window.rosarium .progress-label { color: #5D2F00; }
 .dot-off { color: #d3c4b0; font-size: 20px; margin: 0 3px; }
 .dot-on { color: #e6a800; font-size: 20px; margin: 0 3px; text-shadow: 0 0 5px orange; }
 .title { font-size: 24px; font-weight: bold; margin: 10px 0; }
@@ -253,6 +254,12 @@ class RosarioApp(Gtk.Application):
             return
 
         Gtk.Window.set_default_icon_name(APP_ID)
+        # L'app ha una sua palette chiara: chiede a GTK il tema chiaro anche se il sistema è scuro
+        impostazioni = Gtk.Settings.get_default()
+        if hasattr(Gtk, "InterfaceColorScheme"):  # GTK >= 4.20
+            impostazioni.set_property("gtk-interface-color-scheme", Gtk.InterfaceColorScheme.LIGHT)
+        else:
+            impostazioni.set_property("gtk-application-prefer-dark-theme", False)
         self.win = Gtk.ApplicationWindow(application=self, title="Rosarium")
         self.win.set_default_size(1000, 700)
         self.win.add_css_class("rosarium")
@@ -403,7 +410,7 @@ class RosarioApp(Gtk.Application):
             label=self.U["oggi"].format(giorno=T["giorni"][oggi], misteri=nome_oggi),
             css_classes=["intro-text"], justify=Gtk.Justification.CENTER, wrap=True))
 
-        testo.append(Gtk.Label(label=self.U["oppure"], opacity=0.7))
+        testo.append(Gtk.Label(label=self.U["oppure"], opacity=0.7, css_classes=["dim-text"]))
         chiave = "nome_it" if self.lingua == "IT" else "nome_la"
         scelta = Gtk.DropDown.new_from_strings([m[chiave] for m in MISTERI_DATA])
         scelta.set_selected(self.idx_misteri)

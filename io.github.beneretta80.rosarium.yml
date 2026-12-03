@@ -1,6 +1,6 @@
 app-id: io.github.beneretta80.rosarium
 runtime: org.gnome.Platform
-runtime-version: '47'
+runtime-version: '51'
 sdk: org.gnome.Sdk
 command: rosarium
 
@@ -25,6 +25,12 @@ modules:
       # Per costruire dalla cartella locale. Per Flathub sostituire con:
       #   - type: git
       #     url: https://github.com/Beneretta80/rosarium.git
-      #     tag: v1.1.0
+      #     tag: v1.1.1
       - type: dir
         path: .
+        skip:
+          - .git
+          - .flatpak-builder
+          - build
+          - dist
+          - screenshots

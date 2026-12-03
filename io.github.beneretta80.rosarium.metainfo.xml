@@ -57,6 +57,11 @@
   </supports>
 
   <releases>
+    <release version="1.1.1" date="2026-12-03">
+      <description>
+        <p>Buttons are readable again when the system uses a dark theme. Flatpak updated to the GNOME 51 runtime.</p>
+      </description>
+    </release>
     <release version="1.1.0" date="2026-12-03">
       <description>
         <p>Bug fixes and improvements:</p>
