@@ -1,12 +1,13 @@
 [Desktop Entry]
 Type=Application
 Name=Rosarium
-GenericName=Rosary Prayer App
+GenericName=Rosary Prayer
+GenericName[it]=Preghiera del Rosario
 Comment=Pray the Holy Rosary in Italian and Latin
+Comment[it]=Recita il Santo Rosario in italiano e in latino
 Icon=io.github.beneretta80.rosarium
-Exec=rosario.py
+Exec=rosarium
 Terminal=false
-Categories=Education;Spirituality;GNOME;GTK;
-Keywords=rosary;prayer;catholic;rosario;preghiera;
+Categories=Education;GTK;
+Keywords=rosary;prayer;catholic;chaplet;rosario;preghiera;coroncina;cattolico;
 StartupNotify=true
-StartupWMClass=rosarium

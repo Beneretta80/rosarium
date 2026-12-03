@@ -1,36 +1,73 @@
-# Rosarium 🙏
+# Rosarium 📿
 
-App per recitare il Santo Rosario in italiano e latino.
+App per Linux che guida, grano per grano, nella recita del **Santo Rosario** e di altre coroncine, in **italiano** e in **latino**.
 
-## Caratteristiche
+![Un mistero del Rosario](screenshots/mistero.png)
 
-- ✨ 4 tipi di preghiera:
-  - Rosario Classico (con Misteri del giorno)
-  - Maria che scioglie i nodi
-  - Coroncina alla Divina Misericordia
-  - Corona Angelica di San Michele
-- 🌍 Supporto bilingue: Italiano e Latino
-- 🖼️ Immagini sacre per ogni mistero
-- 📿 Indicatori visivi per le decine
+## Preghiere
+
+- **Santo Rosario**: propone i misteri del giorno (Gioia lun/sab, Dolore mar/ven, Gloria mer/dom, Luce gio), ma puoi sceglierne altri. Ogni mistero ha il suo brano di Vangelo e un'immagine sacra. Si chiude con Salve Regina, Litanie lauretane, preghiera a San Michele ed Eterno riposo.
+- **Maria che scioglie i nodi**
+- **Coroncina alla Divina Misericordia**
+- **Corona Angelica di San Michele Arcangelo**, con le immagini dei nove cori angelici
+
+Un contatore di grani e una barra di avanzamento mostrano sempre a che punto sei.
+
+## Comandi da tastiera
+
+| Tasto | Azione |
+|---|---|
+| Spazio, →, Invio, PagGiù | avanti |
+| ←, Backspace, PagSu | indietro |
+| Esc | torna alla scelta della preghiera |
+| Home | torna all'inizio |
+| Ctrl+Q | esci |
+
+Puoi anche cliccare sul testo o sull'immagine per andare avanti.
 
 ## Installazione
 
-### Da Flathub (presto disponibile)
+Servono Python 3, GTK 4 e PyGObject. Su Debian/Ubuntu:
+
 ```bash
-flatpak install flathub io.github.beneretta80.rosarium
+sudo apt install python3-gi gir1.2-gtk-4.0
 ```
 
-### Da sorgente
+Poi scarica l'app e avviala:
+
 ```bash
 git clone https://github.com/Beneretta80/rosarium.git
 cd rosarium
 python3 rosario.py
 ```
 
-## Requisiti
-- Python 3
-- GTK 4
-- PyGObject
+Per aggiungerla al menu delle applicazioni (solo per il tuo utente):
+
+```bash
+./installa.sh
+```
+
+Per rimuoverla: `./installa.sh --rimuovi`.
+
+### Flatpak
+
+```bash
+flatpak-builder --user --install --force-clean build-dir io.github.beneretta80.rosarium.yml
+flatpak run io.github.beneretta80.rosarium
+```
+
+## Struttura
+
+| File | Contenuto |
+|---|---|
+| `rosario.py` | interfaccia e sequenza dei grani di ogni preghiera |
+| `rosario_data.py` | testi delle preghiere (italiano e latino) e dei misteri |
+| `images/` | immagini sacre e icona |
+
+Per correggere o aggiungere una preghiera basta modificare `rosario_data.py`. Le segnalazioni e i contributi sono benvenuti nelle [Issues](https://github.com/Beneretta80/rosarium/issues).
 
 ## Licenza
-GPL-3.0
+
+Il codice è software libero, distribuito con licenza **GNU GPL v3 o successiva** (vedi [LICENSE](LICENSE)).
+
+I testi delle preghiere sono quelli tradizionali della Chiesa cattolica. Le immagini sono riproduzioni di opere d'arte sacra; se sei titolare dei diritti di una di esse e vuoi che venga rimossa o citata diversamente, apri una issue.

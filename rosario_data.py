@@ -1,22 +1,24 @@
 # rosario_data.py - Dati e traduzioni per l'app Rosarium
 
-LITANIE_TEXT = """Signore, pietà. Signore pietà.
-Cristo, pietà. Cristo pietà.
-Signore, pietà. Signore pietà.
+LITANIE_TEXT = """Signore, pietà. Signore, pietà.
+Cristo, pietà. Cristo, pietà.
+Signore, pietà. Signore, pietà.
 Cristo, ascoltaci. Cristo, ascoltaci.
 Cristo, esaudiscici. Cristo, esaudiscici.
 
-Padre del cielo, che sei Dio, Abbi pietà di noi.
-Figlio, Redentore del mondo, che sei Dio, Abbi pietà di noi.
-Spirito Santo, che sei Dio, Abbi pietà di noi.
-Santa Trinità, unico Dio, Abbi pietà di noi.
+Padre del cielo, che sei Dio, abbi pietà di noi.
+Figlio, Redentore del mondo, che sei Dio, abbi pietà di noi.
+Spirito Santo, che sei Dio, abbi pietà di noi.
+Santa Trinità, unico Dio, abbi pietà di noi.
 
 Santa Maria, prega per noi.
 Santa Madre di Dio, prega per noi.
 Santa Vergine delle vergini, prega per noi.
 Madre di Cristo, prega per noi.
 Madre della Chiesa, prega per noi.
+Madre di misericordia, prega per noi.
 Madre della divina grazia, prega per noi.
+Madre della speranza, prega per noi.
 Madre purissima, prega per noi.
 Madre castissima, prega per noi.
 Madre sempre vergine, prega per noi.
@@ -26,7 +28,6 @@ Madre ammirabile, prega per noi.
 Madre del buon consiglio, prega per noi.
 Madre del Creatore, prega per noi.
 Madre del Salvatore, prega per noi.
-Madre di misericordia, prega per noi.
 Vergine prudentissima, prega per noi.
 Vergine degna di onore, prega per noi.
 Vergine degna di lode, prega per noi.
@@ -48,6 +49,7 @@ Porta del cielo, prega per noi.
 Stella del mattino, prega per noi.
 Salute degli infermi, prega per noi.
 Rifugio dei peccatori, prega per noi.
+Conforto dei migranti, prega per noi.
 Consolatrice degli afflitti, prega per noi.
 Aiuto dei cristiani, prega per noi.
 Regina degli Angeli, prega per noi.
@@ -68,6 +70,76 @@ Agnello di Dio che togli i peccati del mondo, perdonaci, o Signore.
 Agnello di Dio che togli i peccati del mondo, ascoltaci, o Signore.
 Agnello di Dio che togli i peccati del mondo, abbi pietà di noi."""
 
+LITANIE_LA = """Kyrie, eleison. Kyrie, eleison.
+Christe, eleison. Christe, eleison.
+Kyrie, eleison. Kyrie, eleison.
+Christe, audi nos. Christe, audi nos.
+Christe, exaudi nos. Christe, exaudi nos.
+
+Pater de caelis, Deus, miserere nobis.
+Fili, Redemptor mundi, Deus, miserere nobis.
+Spiritus Sancte, Deus, miserere nobis.
+Sancta Trinitas, unus Deus, miserere nobis.
+
+Sancta Maria, ora pro nobis.
+Sancta Dei Genetrix, ora pro nobis.
+Sancta Virgo virginum, ora pro nobis.
+Mater Christi, ora pro nobis.
+Mater Ecclesiae, ora pro nobis.
+Mater misericordiae, ora pro nobis.
+Mater divinae gratiae, ora pro nobis.
+Mater spei, ora pro nobis.
+Mater purissima, ora pro nobis.
+Mater castissima, ora pro nobis.
+Mater inviolata, ora pro nobis.
+Mater intemerata, ora pro nobis.
+Mater amabilis, ora pro nobis.
+Mater admirabilis, ora pro nobis.
+Mater boni consilii, ora pro nobis.
+Mater Creatoris, ora pro nobis.
+Mater Salvatoris, ora pro nobis.
+Virgo prudentissima, ora pro nobis.
+Virgo veneranda, ora pro nobis.
+Virgo praedicanda, ora pro nobis.
+Virgo potens, ora pro nobis.
+Virgo clemens, ora pro nobis.
+Virgo fidelis, ora pro nobis.
+Speculum iustitiae, ora pro nobis.
+Sedes sapientiae, ora pro nobis.
+Causa nostrae laetitiae, ora pro nobis.
+Vas spirituale, ora pro nobis.
+Vas honorabile, ora pro nobis.
+Vas insigne devotionis, ora pro nobis.
+Rosa mystica, ora pro nobis.
+Turris Davidica, ora pro nobis.
+Turris eburnea, ora pro nobis.
+Domus aurea, ora pro nobis.
+Foederis arca, ora pro nobis.
+Ianua caeli, ora pro nobis.
+Stella matutina, ora pro nobis.
+Salus infirmorum, ora pro nobis.
+Refugium peccatorum, ora pro nobis.
+Solacium migrantium, ora pro nobis.
+Consolatrix afflictorum, ora pro nobis.
+Auxilium Christianorum, ora pro nobis.
+Regina Angelorum, ora pro nobis.
+Regina Patriarcharum, ora pro nobis.
+Regina Prophetarum, ora pro nobis.
+Regina Apostolorum, ora pro nobis.
+Regina Martyrum, ora pro nobis.
+Regina Confessorum, ora pro nobis.
+Regina Virginum, ora pro nobis.
+Regina Sanctorum omnium, ora pro nobis.
+Regina sine labe originali concepta, ora pro nobis.
+Regina in caelum assumpta, ora pro nobis.
+Regina sacratissimi Rosarii, ora pro nobis.
+Regina familiae, ora pro nobis.
+Regina pacis, ora pro nobis.
+
+Agnus Dei, qui tollis peccata mundi, parce nobis, Domine.
+Agnus Dei, qui tollis peccata mundi, exaudi nos, Domine.
+Agnus Dei, qui tollis peccata mundi, miserere nobis."""
+
 TRADUZIONI = {
     "IT": {
         "nome": "Italiano",
@@ -80,7 +152,7 @@ TRADUZIONI = {
         "ave_carita": "Ave Maria (per la Carità)",
         "fatima": "O Gesù mio, perdona le nostre colpe, preservaci dal fuoco dell'inferno, porta in Cielo tutte le anime, specialmente le più bisognose della tua misericordia.",
         "regina_pace": "Maria, Regina della Pace, prega per noi e per il mondo intero.",
-        "pater": "Padre nostro, che sei nei cieli, sia santificato il tuo nome, venga il tuo regno, sia fatta la tua volontà, come in cielo così in terra. Dacci oggi il nostro pane quotidiano, e rimetti a noi i nostri debiti come noi li rimettiamo ai nostri debitori, e non abbandonarci alla tentazione, ma liberaci dal male. Amen.",
+        "pater": "Padre nostro, che sei nei cieli, sia santificato il tuo nome, venga il tuo regno, sia fatta la tua volontà, come in cielo così in terra. Dacci oggi il nostro pane quotidiano, e rimetti a noi i nostri debiti come anche noi li rimettiamo ai nostri debitori, e non abbandonarci alla tentazione, ma liberaci dal male. Amen.",
         "ave": "Ave, o Maria, piena di grazia, il Signore è con te. Tu sei benedetta fra le donne e benedetto è il frutto del tuo seno, Gesù. Santa Maria, Madre di Dio, prega per noi peccatori, adesso e nell'ora della nostra morte. Amen.",
         "salve": "Salve, Regina, madre di misericordia, vita, dolcezza e speranza nostra, salve. A te ricorriamo, esuli figli di Eva: a te sospiriamo, gementi e piangenti in questa valle di lacrime. Orsù dunque, avvocata nostra, rivolgi a noi gli occhi tuoi misericordiosi. E mostraci, dopo questo esilio, Gesù, il frutto benedetto del tuo seno. O clemente, o pia, o dolce Vergine Maria.",
         "litanie": LITANIE_TEXT,
@@ -105,7 +177,7 @@ TRADUZIONI = {
         "pater": "Pater noster, qui es in caelis, sanctificetur nomen tuum. Adveniat regnum tuum. Fiat voluntas tua, sicut in caelo et in terra. Panem nostrum quotidianum da nobis hodie, et dimitte nobis debita nostra sicut et nos dimittimus debitoribus nostris. Et ne nos inducas in tentationem, sed libera nos a malo. Amen.",
         "ave": "Ave Maria, gratia plena, Dominus tecum. Benedicta tu in mulieribus, et benedictus fructus ventris tui, Iesus. Sancta Maria, Mater Dei, ora pro nobis peccatoribus, nunc, et in hora mortis nostrae. Amen.",
         "salve": "Salve, Regina, Mater misericordiae, vita, dulcedo, et spes nostra, salve. Ad te clamamus exsules filii Hevae, ad te suspiramus, gementes et flentes in hac lacrimarum valle. Eia, ergo, advocata nostra, illos tuos misericordes oculos ad nos converte. Et Iesum, benedictum fructum ventris tui, nobis post hoc exsilium ostende. O clemens, O pia, O dulcis Virgo Maria.",
-        "litanie": LITANIE_TEXT,
+        "litanie": LITANIE_LA,
         "sotto_litanie": "Ora pro nobis, sancta Dei Genetrix. Ut digni efficiamur promissionibus Christi.",
         "finale": "Oremus.\nConcede nos famulos tuos, quaesumus, Domine Deus, perpetua mentis et corporis sanitate gaudere; et gloriosa beatae Mariae semper Virginis intercessione, a praesenti liberari tristitia, et aeterna perfrui laetitia. Per Christum Dominum nostrum. Amen.",
         "michele": "Sancte Michael Archangele, defende nos in proelio, contra nequitiam et insidias diaboli esto praesidium. Imperet illi Deus, supplices deprecamur: tuque, Princeps militiae caelestis, Satanam aliosque spiritus malignos, qui ad perditionem animarum pervagantur in mundo, divina virtute, in infernum detrude. Amen.",
@@ -315,7 +387,7 @@ Sciogli tutti i nodi del nostro cuore per poter essere liberi di amare: Maria as
 Maria che sciogli i nodi, prega per noi tuo Figlio Gesù Cristo nostro Signore. Amen."""
 }
 # --- TESTI CORONCINA DIVINA MISERICORDIA ---
-MISERICORDIA_TEXTS = {
+MISERICORDIA_IT = {
     "eterno_padre": "Eterno Padre, Ti offro il Corpo e il Sangue, l’anima e la Divinità del Tuo dilettissimo Figlio e Signore nostro Gesù Cristo, in espiazione dei nostri peccati e di quelli del mondo intero.",
     "passione": "Per la Sua dolorosa Passione, abbi misericordia di noi e del mondo intero.",
     "santo_dio": "Santo Dio, Santo Forte, Santo Immortale, abbi pietà di noi e del mondo intero.",
@@ -324,6 +396,15 @@ MISERICORDIA_TEXTS = {
 Chinati su di noi peccatori, risana la nostra debolezza, sconfiggi ogni male, fa' che tutti gli abitanti della terra sperimentino la Tua Misericordia, affinché in Te, Dio Uno e Trino, trovino sempre la fonte della speranza.
 
 Eterno Padre, per la dolorosa Passione e la Resurrezione del Tuo Figlio, abbi misericordia di noi e del mondo intero. Amen."""
+}
+MISERICORDIA_TEXTS = {
+    "IT": MISERICORDIA_IT,
+    "LA": {
+        "eterno_padre": "Pater aeterne, offero tibi Corpus et Sanguinem, Animam et Divinitatem dilectissimi Filii tui, Domini nostri Iesu Christi, in propitiatione pro peccatis nostris et totius mundi.",
+        "passione": "Pro dolorosa eius passione, miserere nobis et totius mundi.",
+        "santo_dio": "Sanctus Deus, Sanctus Fortis, Sanctus Immortalis, miserere nobis et totius mundi.",
+        "conclusiva": MISERICORDIA_IT["conclusiva"],
+    },
 }
 # --- TESTI CORONA ANGELICA (SAN MICHELE) ---
 ANGELICA_TEXTS = {
@@ -367,3 +448,57 @@ ANGELICA_IMMAGINI = [
     "arcangeli.jpg",
     "angeli.jpg"
 ]
+
+# --- TESTI DELL'INTERFACCIA ---
+UI = {
+    "IT": {
+        "benvenuto": "Benvenuti in Rosarium",
+        "continua": "Continua",
+        "premi_spazio": "(oppure premi Spazio)",
+        "scegli": "Scegli la preghiera",
+        "classico": "Santo Rosario",
+        "nodi": "Maria che scioglie i nodi",
+        "misericordia": "Coroncina alla Divina Misericordia",
+        "angelica": "Corona Angelica (San Michele)",
+        "oggi": "Oggi è {giorno}:\nsi recitano i {misteri}",
+        "oppure": "oppure scegli altri misteri:",
+        "inizia": "Inizia",
+        "indietro": "Indietro",
+        "home": "Torna all'inizio",
+        "avanti": "Avanti",
+        "fine": "Fine ✓",
+        "decina": "Decina",
+        "lingua": "Lingua",
+        "info": "Informazioni",
+        "scorciatoie": "Spazio / → / Invio: avanti\n← / Backspace: indietro\nEsc: torna alla scelta\nHome: inizio · Ctrl+Q: esci",
+        "fine_rosario": "Rosario completato!\n\nSia lodato Gesù Cristo.",
+        "fine_preghiera": "Preghiera completata!",
+        "fine_coroncina": "Coroncina completata!",
+        "fine_angelica": "Corona Angelica completata!",
+    },
+    "LA": {
+        "benvenuto": "Salve in Rosarium",
+        "continua": "Procede",
+        "premi_spazio": "(vel preme Spatium)",
+        "scegli": "Elige orationem",
+        "classico": "Sanctum Rosarium",
+        "nodi": "Maria quae nodos solvit",
+        "misericordia": "Corolla Divinae Misericordiae",
+        "angelica": "Corona Angelica (S. Michael)",
+        "oggi": "Hodie est {giorno}:\nrecitamus {misteri}",
+        "oppure": "vel alia mysteria elige:",
+        "inizia": "Incipe",
+        "indietro": "Retro",
+        "home": "Ad initium",
+        "avanti": "Procede",
+        "fine": "Finis ✓",
+        "decina": "Decas",
+        "lingua": "Lingua",
+        "info": "De applicatione",
+        "scorciatoie": "Spatium / → / Enter: procede\n← / Backspace: retro\nEsc: ad electionem\nHome: initium · Ctrl+Q: exi",
+        "fine_rosario": "Rosarium absolutum!\n\nLaudetur Iesus Christus.",
+        "fine_preghiera": "Oratio absoluta!",
+        "fine_coroncina": "Corolla absoluta!",
+        "fine_angelica": "Corona Angelica absoluta!",
+    },
+}

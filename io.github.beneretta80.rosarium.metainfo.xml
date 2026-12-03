@@ -3,51 +3,81 @@
   <id>io.github.beneretta80.rosarium</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
+
   <name>Rosarium</name>
   <summary>Pray the Holy Rosary</summary>
-  
+  <summary xml:lang="it">Recita il Santo Rosario</summary>
+
+  <developer id="io.github.beneretta80">
+    <name>Beneretta80</name>
+  </developer>
+
   <description>
-    <p>
-      Rosarium is an app to pray the Holy Rosary in Italian and Latin.
-    </p>
+    <p>Rosarium guides you bead by bead through the Holy Rosary and other Catholic chaplets, in Italian and Latin.</p>
     <p>Features:</p>
     <ul>
-      <li>Classic Rosary with daily mysteries</li>
+      <li>Holy Rosary with the mysteries of the day, or any mysteries you choose</li>
+      <li>Gospel passage and sacred image for each mystery</li>
       <li>Mary Undoer of Knots</li>
       <li>Divine Mercy Chaplet</li>
       <li>Chaplet of Saint Michael the Archangel</li>
-      <li>Bilingual support: Italian and Latin</li>
-      <li>Sacred images for each mystery</li>
+      <li>Bead counter, progress bar and keyboard navigation</li>
     </ul>
+    <p xml:lang="it">Rosarium ti guida grano per grano nella recita del Santo Rosario e di altre coroncine, in italiano e in latino.</p>
   </description>
-  
+
   <launchable type="desktop-id">io.github.beneretta80.rosarium.desktop</launchable>
-  
+
   <url type="homepage">https://github.com/Beneretta80/rosarium</url>
   <url type="bugtracker">https://github.com/Beneretta80/rosarium/issues</url>
-  
-  <developer_name>Beneretta80</developer_name>
-  
-  <!-- IMPORTANTE: Questo screenshot deve esistere su GitHub! -->
+  <url type="vcs-browser">https://github.com/Beneretta80/rosarium</url>
+
   <screenshots>
     <screenshot type="default">
-      <caption>Main Window</caption>
-      <image>https://raw.githubusercontent.com/Beneretta80/rosarium/main/images/screenshot_main.png</image>
+      <caption>A mystery of the Rosary with its Gospel passage</caption>
+      <image>https://raw.githubusercontent.com/Beneretta80/rosarium/main/screenshots/mistero.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Choosing the prayer</caption>
+      <image>https://raw.githubusercontent.com/Beneretta80/rosarium/main/screenshots/selezione.png</image>
     </screenshot>
   </screenshots>
-  
-  <categories>
-    <category>Education</category>
-    <category>Spirituality</category>
-  </categories>
-  
+
+  <branding>
+    <color type="primary" scheme_preference="light">#faf0e6</color>
+    <color type="primary" scheme_preference="dark">#5d2f00</color>
+  </branding>
+
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </supports>
+
   <releases>
+    <release version="1.1.0" date="2026-12-03">
+      <description>
+        <p>Bug fixes and improvements:</p>
+        <ul>
+          <li>Going back past the start of a decade no longer gets stuck</li>
+          <li>Images of the nine angelic choirs are now shown</li>
+          <li>The prayer stops at the end instead of showing empty pages</li>
+          <li>Choose any set of mysteries, not only those of the day</li>
+          <li>Next button, progress bar and more keyboard shortcuts</li>
+          <li>Latin Litany of Loreto and Divine Mercy prayers</li>
+          <li>Our Father updated to the 2020 Italian Missal</li>
+          <li>Smaller images and faster navigation</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.0.0" date="2025-01-11">
       <description>
         <p>Initial release</p>
       </description>
     </release>
   </releases>
-  
-  <content_rating type="oars-1.1" />
+
+  <content_rating type="oars-1.1"/>
 </component>

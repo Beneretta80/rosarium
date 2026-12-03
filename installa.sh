@@ -1,56 +1,41 @@
-#!/bin/bash
+#!/bin/sh
+# Installa Rosarium per l'utente corrente (senza Flatpak).
+# Uso:  ./installa.sh            installa
+#       ./installa.sh --rimuovi  disinstalla
+set -e
 
-# Percorso della cartella (lo prende in automatico da dove sei ora)
-APP_DIR="/home/benerettafamily/Rosario"
-SCRIPT_PATH="$APP_DIR/rosario.py"
-DESKTOP_FILE="$APP_DIR/rosarium.desktop"
+APP_ID="io.github.beneretta80.rosarium"
+SRC_DIR="$(cd "$(dirname "$0")" && pwd)"
+DATA="${XDG_DATA_HOME:-$HOME/.local/share}"
+DEST="$DATA/rosarium"
+BIN="$HOME/.local/bin/rosarium"
+DESKTOP="$DATA/applications/$APP_ID.desktop"
+ICON="$DATA/icons/hicolor/scalable/apps/$APP_ID.svg"
 
-echo "=== Inizio Installazione Rosarium ==="
+if [ "$1" = "--rimuovi" ]; then
+    rm -rf "$DEST" "$BIN" "$DESKTOP" "$ICON"
+    echo "Rosarium rimosso."
+    exit 0
+fi
 
-# 1. Controllo se il file python esiste
-if [ ! -f "$SCRIPT_PATH" ]; then
-    echo "ERRORE: Non trovo il file $SCRIPT_PATH"
-    echo "Controlla che il file si chiami esattamente 'rosario.py'"
+if ! python3 -c "import gi; gi.require_version('Gtk', '4.0')" 2>/dev/null; then
+    echo "Mancano GTK 4 e PyGObject. Su Debian/Ubuntu:"
+    echo "  sudo apt install python3-gi gir1.2-gtk-4.0"
     exit 1
 fi
 
-# 2. Rendo eseguibile lo script Python
-chmod +x "$SCRIPT_PATH"
-echo "✔ Permessi esecuzione concessi a rosario.py"
+mkdir -p "$DEST/images" "$(dirname "$BIN")" "$(dirname "$DESKTOP")" "$(dirname "$ICON")"
+cp "$SRC_DIR/rosario.py" "$SRC_DIR/rosario_data.py" "$DEST/"
+cp "$SRC_DIR"/images/*.jpg "$DEST/images/"
+cp "$SRC_DIR/images/icona.svg" "$ICON"
 
-# 3. Rigenero il file .desktop per essere sicuro che sia perfetto
-echo "✔ Rigenerazione file icona..."
-cat > "$DESKTOP_FILE" << EOF
-[Desktop Entry]
-Version=1.0
-Type=Application
-Name=Rosarium
-Comment=Recita il Santo Rosario
-Exec=/usr/bin/python3 $SCRIPT_PATH
-Path=$APP_DIR/
-Icon=$APP_DIR/images/madonna_pompei.jpg
-Terminal=false
-Categories=Utility;Education;
-StartupNotify=true
-EOF
+printf '#!/bin/sh\nexec python3 "%s/rosario.py" "$@"\n' "$DEST" > "$BIN"
+chmod +x "$BIN"
 
-# 4. Rendo eseguibile l'icona stessa
-chmod +x "$DESKTOP_FILE"
+sed "s|^Exec=.*|Exec=$BIN|" "$SRC_DIR/$APP_ID.desktop" > "$DESKTOP"
 
-# 5. Copio l'icona nel menu delle applicazioni di Ubuntu
-# (Questo è il passaggio chiave per non far aprire l'editor di testo)
-USER_APPS_DIR="$HOME/.local/share/applications"
-mkdir -p "$USER_APPS_DIR"
-cp "$DESKTOP_FILE" "$USER_APPS_DIR/"
-echo "✔ Icona copiata nel menu applicazioni"
+update-desktop-database "$DATA/applications" 2>/dev/null || true
+gtk-update-icon-cache -q "$DATA/icons/hicolor" 2>/dev/null || true
 
-# 6. Provo a marcare il file come "fidato" (funziona su alcune versioni di GNOME)
-gio set "$DESKTOP_FILE" metadata::trusted true 2>/dev/null
-gio set "$USER_APPS_DIR/rosarium.desktop" metadata::trusted true 2>/dev/null
-
-echo ""
-echo "=== INSTALLAZIONE COMPLETATA! ==="
-echo "Ora fai questa prova:"
-echo "1. Premi il tasto Windows (Super) sulla tastiera."
-echo "2. Scrivi 'Rosarium' nella barra di ricerca."
-echo "3. Clicca sull'icona che appare."
+echo "Rosarium installato. Cercalo nel menu delle applicazioni"
+echo "oppure avvialo con:  $BIN"
