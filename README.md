@@ -27,6 +27,18 @@ Puoi anche cliccare sul testo o sull'immagine per andare avanti.
 
 ## Installazione
 
+### Pacchetto .deb (Debian, Ubuntu, Linux Mint…)
+
+Scarica `rosarium_<versione>_all.deb` dalla pagina [Releases](https://github.com/Beneretta80/rosarium/releases) e installalo con un doppio clic, oppure da terminale:
+
+```bash
+sudo apt install ./rosarium_1.1.0_all.deb
+```
+
+Le dipendenze (GTK 4 e PyGObject) vengono installate in automatico. Per creare il pacchetto dai sorgenti: `./crea_deb.sh` (il file finisce in `dist/`).
+
+### Dai sorgenti
+
 Servono Python 3, GTK 4 e PyGObject. Su Debian/Ubuntu:
 
 ```bash
@@ -70,4 +82,4 @@ Per correggere o aggiungere una preghiera basta modificare `rosario_data.py`. Le
 
 Il codice è software libero, distribuito con licenza **GNU GPL v3 o successiva** (vedi [LICENSE](LICENSE)).
 
-I testi delle preghiere sono quelli tradizionali della Chiesa cattolica. Le immagini sono riproduzioni di opere d'arte sacra; se sei titolare dei diritti di una di esse e vuoi che venga rimossa o citata diversamente, apri una issue.
+I testi delle preghiere sono quelli tradizionali della Chiesa cattolica. Le immagini sono riproduzioni di dipinti di arte sacra (tra cui la *Madonna del Rosario* di Caravaggio, 1607) in pubblico dominio; se ritieni che una di esse sia coperta da diritti, apri una issue e verrà rimossa.

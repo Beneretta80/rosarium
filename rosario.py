@@ -58,7 +58,7 @@ def immagine(nome):
 
 
 IMG_POMPEI = immagine("madonna_pompei.jpg")
-IMG_CORONA = immagine("corona_rosario.jpg") or IMG_POMPEI
+IMG_CORONA = immagine("madonna_rosario_caravaggio.jpg") or IMG_POMPEI
 IMG_NODI = immagine("madonna_scioglie_nodi.jpg") or IMG_CORONA
 IMG_MISERICORDIA = immagine("divina_misericordia.jpg") or IMG_CORONA
 IMG_ANGELICA = immagine("corona_angelica.jpg") or IMG_CORONA
