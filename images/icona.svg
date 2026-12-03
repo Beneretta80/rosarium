@@ -1,27 +1,88 @@
 <svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-  <!-- Sfondo: Squircle (forma tipica delle app Linux moderne) -->
-  <rect x="32" y="32" width="448" height="448" rx="100" ry="100" fill="#0055A4" />
-  
-  <!-- Bordo dorato sottile -->
-  <rect x="32" y="32" width="448" height="448" rx="100" ry="100" fill="none" stroke="#FFD700" stroke-width="10" opacity="0.5"/>
+  <defs>
+    <linearGradient id="sfondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1565C0"/>
+      <stop offset="1" stop-color="#0D3B7A"/>
+    </linearGradient>
+    <linearGradient id="oro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE57A"/>
+      <stop offset="1" stop-color="#E0A800"/>
+    </linearGradient>
+  </defs>
+  <!-- Riquadro arrotondato -->
+  <rect x="32" y="32" width="448" height="448" rx="100" fill="url(#sfondo)"/>
+  <rect x="37" y="37" width="438" height="438" rx="95" fill="none" stroke="#FFD700" stroke-width="6" opacity="0.45"/>
 
-  <!-- Corona del Rosario stilizzata -->
-  <g transform="translate(256, 256)">
-    <!-- Cerchio di grani -->
-    <circle cx="0" cy="-60" r="140" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.6"/>
-    
-    <!-- Grani principali (Decine) -->
-    <circle cx="0" cy="-200" r="18" fill="#FFD700" />
-    <circle cx="135" cy="-105" r="18" fill="#FFD700" />
-    <circle cx="85" cy="55" r="18" fill="#FFD700" />
-    <circle cx="-85" cy="55" r="18" fill="#FFD700" />
-    <circle cx="-135" cy="-105" r="18" fill="#FFD700" />
+  <!-- Catenella della corona -->
+  <circle cx="256" cy="178" r="112" fill="none" stroke="#FFF4C2" stroke-width="2" opacity="0.5"/>
+  <line x1="256" y1="290" x2="256" y2="398" stroke="#FFF4C2" stroke-width="2" opacity="0.6"/>
 
-    <!-- Croce in basso -->
-    <g transform="translate(0, 110)">
-      <line x1="0" y1="0" x2="0" y2="60" stroke="#FFD700" stroke-width="8" stroke-linecap="round"/>
-      <!-- Corpo Croce -->
-      <path d="M0 60 L0 140 M-30 90 L30 90" stroke="#FFD700" stroke-width="12" stroke-linecap="round" />
-    </g>
-  </g>
+  <!-- 5 decine: 50 Ave Maria e 4 Padre Nostro (il quinto è sul pendente) -->
+  <circle cx="230.8" cy="287.1" r="5" fill="#FFF4C2"/>
+  <circle cx="219.0" cy="283.7" r="5" fill="#FFF4C2"/>
+  <circle cx="207.6" cy="279.0" r="5" fill="#FFF4C2"/>
+  <circle cx="196.8" cy="273.1" r="5" fill="#FFF4C2"/>
+  <circle cx="186.7" cy="266.0" r="5" fill="#FFF4C2"/>
+  <circle cx="177.5" cy="257.9" r="5" fill="#FFF4C2"/>
+  <circle cx="169.2" cy="248.8" r="5" fill="#FFF4C2"/>
+  <circle cx="161.9" cy="238.8" r="5" fill="#FFF4C2"/>
+  <circle cx="155.8" cy="228.1" r="5" fill="#FFF4C2"/>
+  <circle cx="150.9" cy="216.8" r="5" fill="#FFF4C2"/>
+  <circle cx="147.3" cy="205.1" r="9" fill="#FFD700"/>
+  <circle cx="145.0" cy="193.0" r="5" fill="#FFF4C2"/>
+  <circle cx="144.0" cy="180.7" r="5" fill="#FFF4C2"/>
+  <circle cx="144.4" cy="168.4" r="5" fill="#FFF4C2"/>
+  <circle cx="146.1" cy="156.2" r="5" fill="#FFF4C2"/>
+  <circle cx="149.2" cy="144.3" r="5" fill="#FFF4C2"/>
+  <circle cx="153.5" cy="132.7" r="5" fill="#FFF4C2"/>
+  <circle cx="159.1" cy="121.8" r="5" fill="#FFF4C2"/>
+  <circle cx="165.9" cy="111.5" r="5" fill="#FFF4C2"/>
+  <circle cx="173.7" cy="102.0" r="5" fill="#FFF4C2"/>
+  <circle cx="182.6" cy="93.4" r="5" fill="#FFF4C2"/>
+  <circle cx="192.3" cy="85.9" r="9" fill="#FFD700"/>
+  <circle cx="202.8" cy="79.4" r="5" fill="#FFF4C2"/>
+  <circle cx="213.9" cy="74.2" r="5" fill="#FFF4C2"/>
+  <circle cx="225.6" cy="70.2" r="5" fill="#FFF4C2"/>
+  <circle cx="237.6" cy="67.5" r="5" fill="#FFF4C2"/>
+  <circle cx="249.8" cy="66.2" r="5" fill="#FFF4C2"/>
+  <circle cx="262.2" cy="66.2" r="5" fill="#FFF4C2"/>
+  <circle cx="274.4" cy="67.5" r="5" fill="#FFF4C2"/>
+  <circle cx="286.4" cy="70.2" r="5" fill="#FFF4C2"/>
+  <circle cx="298.1" cy="74.2" r="5" fill="#FFF4C2"/>
+  <circle cx="309.2" cy="79.4" r="5" fill="#FFF4C2"/>
+  <circle cx="319.7" cy="85.9" r="9" fill="#FFD700"/>
+  <circle cx="329.4" cy="93.4" r="5" fill="#FFF4C2"/>
+  <circle cx="338.3" cy="102.0" r="5" fill="#FFF4C2"/>
+  <circle cx="346.1" cy="111.5" r="5" fill="#FFF4C2"/>
+  <circle cx="352.9" cy="121.8" r="5" fill="#FFF4C2"/>
+  <circle cx="358.5" cy="132.7" r="5" fill="#FFF4C2"/>
+  <circle cx="362.8" cy="144.3" r="5" fill="#FFF4C2"/>
+  <circle cx="365.9" cy="156.2" r="5" fill="#FFF4C2"/>
+  <circle cx="367.6" cy="168.4" r="5" fill="#FFF4C2"/>
+  <circle cx="368.0" cy="180.7" r="5" fill="#FFF4C2"/>
+  <circle cx="367.0" cy="193.0" r="5" fill="#FFF4C2"/>
+  <circle cx="364.7" cy="205.1" r="9" fill="#FFD700"/>
+  <circle cx="361.1" cy="216.8" r="5" fill="#FFF4C2"/>
+  <circle cx="356.2" cy="228.1" r="5" fill="#FFF4C2"/>
+  <circle cx="350.1" cy="238.8" r="5" fill="#FFF4C2"/>
+  <circle cx="342.8" cy="248.8" r="5" fill="#FFF4C2"/>
+  <circle cx="334.5" cy="257.9" r="5" fill="#FFF4C2"/>
+  <circle cx="325.3" cy="266.0" r="5" fill="#FFF4C2"/>
+  <circle cx="315.2" cy="273.1" r="5" fill="#FFF4C2"/>
+  <circle cx="304.4" cy="279.0" r="5" fill="#FFF4C2"/>
+  <circle cx="293.0" cy="283.7" r="5" fill="#FFF4C2"/>
+  <circle cx="281.2" cy="287.1" r="5" fill="#FFF4C2"/>
+
+  <!-- Crociera centrale -->
+  <ellipse cx="256" cy="300" rx="13" ry="16" fill="url(#oro)" stroke="#8A6400" stroke-width="2"/>
+
+  <!-- Grani iniziali: Padre Nostro, tre Ave Maria, Gloria -->
+  <circle cx="256" cy="330" r="9" fill="#FFD700"/>
+  <circle cx="256" cy="347" r="5" fill="#FFF4C2"/>
+  <circle cx="256" cy="360" r="5" fill="#FFF4C2"/>
+  <circle cx="256" cy="373" r="5" fill="#FFF4C2"/>
+  <circle cx="256" cy="390" r="9" fill="#FFD700"/>
+
+  <!-- Croce -->
+  <path d="M256 402 V458 M236 422 H276" stroke="url(#oro)" stroke-width="11" stroke-linecap="round"/>
 </svg>

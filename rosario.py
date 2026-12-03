@@ -45,7 +45,7 @@ from rosario_data import (  # noqa: E402
 )
 
 APP_ID = "io.github.beneretta80.rosarium"
-VERSIONE = "1.1.1"
+VERSIONE = "1.1.2"
 IMG_DIR = os.path.join(BASE_DIR, "images")
 
 

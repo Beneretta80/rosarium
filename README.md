@@ -61,13 +61,6 @@ Per aggiungerla al menu delle applicazioni (solo per il tuo utente):
 
 Per rimuoverla: `./installa.sh --rimuovi`.
 
-### Flatpak
-
-```bash
-flatpak-builder --user --install --force-clean build-dir io.github.beneretta80.rosarium.yml
-flatpak run io.github.beneretta80.rosarium
-```
-
 ## Struttura
 
 | File | Contenuto |

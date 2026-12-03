@@ -1,5 +1,5 @@
 #!/bin/sh
-# Installa Rosarium per l'utente corrente (senza Flatpak).
+# Installa Rosarium per l'utente corrente (senza pacchetto .deb).
 # Uso:  ./installa.sh            installa
 #       ./installa.sh --rimuovi  disinstalla
 set -e
